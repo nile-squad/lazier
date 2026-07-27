@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && gen:og",
+    "build:og": "vite build && gen:og",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

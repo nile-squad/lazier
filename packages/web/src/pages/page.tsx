@@ -225,14 +225,14 @@ export default function HomePage() {
     <div className="min-h-screen bg-[#0a0a0f] text-white antialiased">
       <Head>
         <title>Lazier - A coding harness with an AI engineering team built in</title>
-        <meta name="description" content="Lazier routes work to specialized agents for planning, implementation, context, and testing. Each role uses the model best suited for the job, giving you higher quality at lower cost." />
-        <meta property="og:title" content="Lazier - A coding harness with an AI engineering team built in" />
-        <meta property="og:description" content="Lazier routes work to specialized agents for planning, implementation, context, and testing. Each role uses the model best suited for the job." />
+        <meta name="description" content="Lazier is an AI-native desktop coding workspace. A team of specialized agents plans, builds, and reviews your code. Lead plans, Backend builds, Frontend ships, QA verifies. You direct, the team delivers." />
+        <meta property="og:title" content="Lazier - AI Engineering Team for Developers" />
+        <meta property="og:description" content="An AI-native desktop coding workspace where specialized agents plan, build, and review your code. You direct the team, they deliver the work." />
         <meta property="og:image" content="/og.png" />
         <meta property="og:url" content="https://lazier.app" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Lazier - A coding harness with an AI engineering team built in" />
-        <meta name="twitter:description" content="Lazier routes work to specialized agents for planning, implementation, context, and testing." />
+        <meta name="twitter:title" content="Lazier - AI Engineering Team for Developers" />
+        <meta name="twitter:description" content="An AI-native desktop coding workspace where specialized agents plan, build, and review your code." />
         <meta name="twitter:image" content="/og.png" />
         <link rel="canonical" href="https://lazier.app" />
       </Head>

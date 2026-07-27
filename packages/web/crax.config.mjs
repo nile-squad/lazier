@@ -19,7 +19,7 @@ export default {
     template: 'default',
     width: 1200,
     height: 630,
-    font: 'Inter',
+    font: 'Outfit',
     outputDir: 'dist/og',
   },
 }
