@@ -220,6 +220,11 @@ function Footer() {
   )
 }
 
+export const ogImage = {
+  title: 'Lazier',
+  description: 'A coding harness with an AI engineering team built in.',
+}
+
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-[#0a0a0f] text-white antialiased">
