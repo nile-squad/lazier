@@ -1,0 +1,44 @@
+node_modules/
+build/
+dist/
+artifacts/
+*.tsbuildinfo
+
+# Dev configs
+opencode.json
+components.json
+electrobun.config.ts
+vite.config.ts
+tsconfig.json
+tailwind.config.js
+
+# Internal docs
+AGENTS.md
+COPYWRITING.md
+design-system.md
+documentation-guidelines.md
+spec-guidelines.md
+llms.txt
+docs/
+designs/
+
+# Desktop app source (not part of open source landing page)
+src/
+bun.lock
+
+# Web package dev files
+packages/web/skills/
+packages/web/.prettierrc
+packages/web/eslint.config.js
+packages/web/pnpm-lock.yaml
+packages/web/pnpm-workspace.yaml
+packages/web/Caddyfile
+packages/web/Dockerfile
+packages/web/LICENSE
+packages/web/README.md
+packages/web/dist/
+packages/web/.crax/
+
+# OS
+.DS_Store
+*.log
