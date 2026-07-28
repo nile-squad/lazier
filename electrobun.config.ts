@@ -2,18 +2,17 @@ import type { ElectrobunConfig } from "electrobun";
 
 export default {
 	app: {
-		name: "react-tailwind-vite",
-		identifier: "reacttailwindvite.electrobun.dev",
-		version: "0.0.1",
+		name: "Lazier",
+		identifier: "app.lazier.desktop",
+		version: "0.1.0",
 	},
 	build: {
-		// Vite builds to dist/, we copy from there
 		copy: {
 			"dist/index.html": "views/mainview/index.html",
 			"dist/assets": "views/mainview/assets",
+			"drizzle": "drizzle",
 		},
-		// Ignore Vite output in watch mode — HMR handles view rebuilds separately
-		watchIgnore: ["dist/**"],
+		watchIgnore: [],
 		mac: {
 			bundleCEF: false,
 		},
@@ -23,5 +22,9 @@ export default {
 		win: {
 			bundleCEF: false,
 		},
+	},
+	release: {
+		baseUrl: "https://lazier.app/releases",
+		generatePatch: true,
 	},
 } satisfies ElectrobunConfig;

@@ -4,6 +4,8 @@ Here's a recap of everything we've settled on.
 
 ---
 
+> **For agents:** Visual layout details are in [designs/mockups/](../designs/mockups/). Read those instead of opening PNGs.
+
 # Overall Product Philosophy
 
 ### AI-native, IDE-first

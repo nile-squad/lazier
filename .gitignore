@@ -15,3 +15,6 @@ packages/web/.crax/
 # OS
 .DS_Store
 *.log
+
+# Local backups (AGENTS.md — never commit trash)
+trash/
